@@ -1,0 +1,5 @@
+quarter,course_code,course_name,sln,section,section_type,credits,days,start_time,end_time
+Winter 2027,STAT 180,Introduction to Data Science,20497,A,lecture,4,Mon|Wed,16:30,17:50
+Winter 2027,STAT 180,Introduction to Data Science,20498,AA,quiz,,Fri,14:30,15:20
+Winter 2027,STAT 180,Introduction to Data Science,20499,AB,quiz,,Fri,15:30,16:20
+Winter 2027,STAT 220,Statistical Reasoning,20500,A,lecture,5,Mon|Wed|Fri,08:30,09:20
